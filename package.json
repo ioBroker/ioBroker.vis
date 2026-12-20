@@ -43,7 +43,7 @@
     "@types/node": "^22.20.5",
     "iobroker.web": "*",
     "puppeteer": "^25.18.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
   "bugs": {
