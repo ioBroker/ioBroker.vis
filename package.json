@@ -40,7 +40,7 @@
     "@iobroker/vis-2-widgets-testing": "^2.0.1",
     "@iobroker/web-components": "^0.8.0",
     "@tsconfig/node22": "^22.0.8",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.8",
     "iobroker.web": "*",
     "puppeteer": "^25.18.1",
     "tsx": "^4.23.16",
