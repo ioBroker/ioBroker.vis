@@ -42,7 +42,7 @@
     "@tsconfig/node22": "^22.0.8",
     "@types/node": "^22.20.8",
     "iobroker.web": "*",
-    "puppeteer": "^25.18.1",
+    "puppeteer": "^26.2.0",
     "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
