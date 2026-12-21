@@ -141,7 +141,6 @@
     "localLinks": {
       "_default": "%web_protocol%://%ip%:%web_port%/vis/edit.html"
     },
-    "license": "MIT",
     "dependencies": [
       {
         "web": ">=3.0.12"
@@ -163,24 +162,30 @@
       "config": "none"
     },
     "licenseInformation": {
+      "license": "MIT",
       "type": "free"
     },
+    "nogit": true,
     "compact": true,
     "eraseOnUpload": false,
-    "welcomeScreen": {
-      "link": "vis/index.html",
-      "name": "vis runtime",
-      "img": "vis/img/favicon.png",
-      "color": "#ffe9c8",
-      "order": 0
-    },
-    "welcomeScreenPro": {
-      "link": "vis/edit.html",
-      "name": "vis editor",
-      "img": "vis/img/faviconEdit.png",
-      "color": "#c8ffe1",
-      "order": 1
-    }
+    "welcomeScreen": [
+      {
+        "link": "vis/index.html",
+        "name": "vis runtime",
+        "img": "vis/img/favicon.png",
+        "color": "#ffe9c8",
+        "order": 0
+      }
+    ],
+    "welcomeScreenPro": [
+      {
+        "link": "vis/edit.html",
+        "name": "vis editor",
+        "img": "vis/img/faviconEdit.png",
+        "color": "#c8ffe1",
+        "order": 1
+      }
+    ]
   },
   "native": {
     "defaultFileMode": 1604

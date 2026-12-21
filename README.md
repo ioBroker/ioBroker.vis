@@ -216,6 +216,10 @@ Notice that these settings are valid only for reconnection and not for the first
     ### **WORK IN PROGRESS**
 -->
 ## Changelog
+### **WORK IN PROGRESS**
+* (bluefox) Corrected `io-package.json`: license information and format of the welcome screen links
+* (bluefox) The installation directly from GitHub is blocked, because the built files are only in the npm package
+
 ### 1.6.1 (2026-11-20)
 * (bluefox) Added support of ioBroker web components (`@iobroker/web-components`): the components of the installed adapters are shown as widgets of the set "webcomponents"
 
