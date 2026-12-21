@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis",
-    "version": "1.6.1",
+    "version": "1.6.2",
     "news": {
+      "1.6.2": {
+        "en": "Corrected `io-package.json`: license information and format of the welcome screen links\nThe installation directly from GitHub is blocked, because the built files are only in the npm package",
+        "de": "`io-package.json` korrigiert: Lizenzdaten und Format der Willkommens-Links\nDie Installation direkt von GitHub ist gesperrt, da die Built-Dateien nur im NPM-Paket sind",
+        "ru": "Исправлено `io-package.json`: информация о лицензии и формат ссылок на экране приветствия\nУстановка непосредственно из GitHub заблокирована, поскольку встроенные файлы находятся только в пакете npm",
+        "pt": "Corrigido o `io-package.json`: dados da licença e formato dos links da tela de boas-vindas\nA instalação direta do GitHub é bloqueada, pois os arquivos criados só estão no pacote npm",
+        "nl": "`io-package.json` gecorrigeerd: licentie-informatie en formaat van de links naar het welkomstscherm\nDe installatie rechtstreeks vanaf GitHub is geblokkeerd, omdat de ingebouwde bestanden alleen in het npm-pakket zitten",
+        "fr": "« io-package.json » corrigé : informations de licence et format des liens de l'écran d'accueil\nL'installation directe depuis GitHub est bloquée car les fichiers créés ne sont que dans le package npm",
+        "it": "`io-package.json` corretto: dati sulla licenza e formato dei link di benvenuto\nL'installazione diretta da GitHub è bloccata, perché i file compilati sono solo nel pacchetto npm",
+        "es": "Se corrigió `io-package.json`: información de licencia y formato de la pantalla de bienvenida\nLa instalación directa desde GitHub está bloqueada porque los archivos creados solo están en el paquete npm",
+        "pl": "Poprawiono `io-package.json`: informacje o licencji i format linków na ekranie powitalnym\nInstalacja bezpośrednio z GitHub jest zablokowana, ponieważ wbudowane pliki znajdują się tylko w pakiecie npm",
+        "uk": "Виправлено `io-package.json`: інформація про ліцензію та формат посилань на екран вітання\nУстановка безпосередньо з GitHub заблокована, оскільки вбудовані файли знаходяться лише в пакеті npm",
+        "zh-cn": "更正了 `io-package.json`：许可证信息和欢迎屏幕链接的格式\n直接从 GitHub 安装被阻止，因为构建的文件只在 npm 包中"
+      },
       "1.6.1": {
         "en": "Added support of ioBroker web components (`@iobroker/web-components`): the components of the installed adapters are shown as widgets of the set \"webcomponents\"",
         "de": "Unterstützung von ioBroker-Webkomponenten hinzugefügt (`@iobroker /web-components`): Die Komponenten der installierten Adapter werden als Widgets angezeigt",
@@ -80,19 +93,6 @@
         "pl": "dodano nową operację wiązania dla uzyskania własności obiektów JSON lub JSON\nZinicjował inicjację lokalnych zmiennych _\nadAtRuntime\nDynamiczny manifest internetowy\nOptymizacja podstawowego przeglądu widget8\nZmienił rejestry wiążące się z umlauts\nPierwsza instalacja wizy",
         "uk": "додано нову операцію для отримання майна JSON або об'єкта\nПеревірка ініціалізації змінних локальних_\nфіксована підпискаOidAtRuntime\nДодана динамічна веб-проявка\nОптимізація для базового перегляду у віджеті8\nЗмінений обов'язковий regex для прийняття umlauts\nВиправлена перша установка в'язнів",
         "zh-cn": "增加新的具有约束力的行动,以获得联合执行董事会或目标的财产。\n检查当地的初始化:变量\n固定签名\n增加动态网站\nA. 彻底审查目标8\nB. 修改具有约束力的条例以接受劳教\n更正"
-      },
-      "1.5.1": {
-        "en": "Changed License: it is now MIT, and the license check was removed",
-        "de": "Änderung der Lizenz: es ist jetzt MIT, und die Lizenzprüfung wurde entfernt",
-        "ru": "Изменена лицензия: сейчас MIT, и проверка лицензии была удалена",
-        "pt": "Licença alterada: é agora MIT, e a verificação da licença foi removida",
-        "nl": "Veranderde License, het is nu MIT en de rijbewijs is verwijderd",
-        "fr": "Licence modifiée: il est maintenant MIT, et le contrôle de licence a été supprimé",
-        "it": "Licenza modificata: è ora MIT e il controllo della licenza è stato rimosso",
-        "es": "Licencia modificada: ahora es MIT, y el cheque de licencia fue eliminado",
-        "pl": "Changed License: obecnie MIT, a kontrola licencji została usunięta",
-        "uk": "Змінена ліцензія: тепер MIT, а також зняття ліцензії",
-        "zh-cn": "修改的许可证:现在是投资条约,被取消许可证检查。"
       }
     },
     "title": "Visualisation",

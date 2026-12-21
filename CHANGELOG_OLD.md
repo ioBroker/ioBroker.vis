@@ -1,4 +1,13 @@
 # Older changes
+## 1.5.4 (2023-11-29)
+* (agav99) added the new binding operation for getting property of JSON or object
+* (agav99) Checked the initialization of the `local_` variables
+* (agav99) fixed subscribeOidAtRuntime
+* (stephanritscher) Added dynamic web manifest
+* (agav99) Optimization for basic-view in widget8
+* (oweitman) Changed binding regex to accept umlauts
+* (mcm1957) Corrected first installation of vis
+
 ## 1.5.1 (2023-11-06)
 * (bluefox) Changed License: it is now MIT, and the license check was removed
 
@@ -708,14 +717,12 @@
 - (bluefox) decrease size of widget_helper (selection frame)
 - (bluefox) fix "time stamp" and "last change" widgets
 
-
 ## 0.2.4 (2015-02-22)
 - (bluefox) create some previews
 - (bluefox) fix error with color editor.css
 - (bluefox) new lcars widget - End
 - (bluefox) show images in selectID dialog
 - (bluefox) fix jqui buttons
-
 
 ## 0.2.3 (2015-02-21)
 - (bluefox) add tooltips to buttons
@@ -734,7 +741,6 @@
 - (bluefox) support of sayIt and control
 - (smiling_Jack) show color in edit
 - (smiling_Jack) show settings in full screen mode
-
 
 ## 0.2.1 (2015-02-14)
 - (smiling_Jack) widget lock & no Drag
