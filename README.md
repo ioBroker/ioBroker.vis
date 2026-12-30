@@ -216,7 +216,7 @@ Notice that these settings are valid only for reconnection and not for the first
     ### **WORK IN PROGRESS**
 -->
 ## Changelog
-### **WORK IN PROGRESS**
+### 1.6.3 (2026-12-30)
 * (@Voodoo2man) Fixed the missing channel above datapoint counts.
 
 ### 1.6.2 (2026-12-21)
@@ -239,9 +239,6 @@ Notice that these settings are valid only for reconnection and not for the first
 * (bluefox) Global `let`/`const` variables of widget sets are visible again if the widget sets are loaded dynamically (e.g. via cloud).
 * (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now.
 * (bluefox) Removed usage of `storage` and uses localStorage instead.
-
-### 1.5.5 (2024-04-12)
-* (bluefox) Corrected small warning
 
 ## License
 The MIT License (MIT)

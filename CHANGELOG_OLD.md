@@ -1,4 +1,7 @@
 # Older changes
+## 1.5.5 (2024-04-12)
+* (bluefox) Corrected small warning
+
 ## 1.5.4 (2023-11-29)
 * (agav99) added the new binding operation for getting property of JSON or object
 * (agav99) Checked the initialization of the `local_` variables
