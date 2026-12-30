@@ -201,6 +201,26 @@
       "native": {}
     },
     {
+      "_id": "datapoints",
+      "type": "channel",
+      "common": {
+        "name": {
+          "en": "Datapoint counts",
+          "de": "Datenpunktanzahl",
+          "ru": "Количество точек данных",
+          "pt": "Contagem de pontos de dados",
+          "nl": "Aantal datapunten",
+          "fr": "Nombre de points de données",
+          "it": "Conteggio dei punti dati",
+          "es": "Recuento de puntos de datos",
+          "pl": "Liczba punktów danych",
+          "uk": "Кількість точок даних",
+          "zh-cn": "数据点数量"
+        }
+      },
+      "native": {}
+    },
+    {
       "_id": "control",
       "type": "channel",
       "common": {
