@@ -3609,9 +3609,11 @@ vis = $.extend(true, vis, {
                             mapping[importObject[widget].groupName] = widgetId;
                         }
 
-                        if (importObject[widget].tpl === '_tplGroup') {
+                        if (importObject[widget].tpl === '_tplGroup' && importObject[widget].data && importObject[widget].data.members) {
                             for (var d = 0; d < importObject[widget].data.members.length; d++) {
-                                vis.views[view].widgets[importObject[widget].data.members[d]].groupid=widgetId;
+                                if (vis.views[view].widgets[importObject[widget].data.members[d]]) {
+                                    vis.views[view].widgets[importObject[widget].data.members[d]].groupid = widgetId;
+                                }
                             }
                         }
 
@@ -4007,7 +4009,9 @@ vis = $.extend(true, vis, {
 
         if (options.grouped || viewDiv !== view) {
             this.views[view].widgets[widgetId].grouped = true;
-            this.views[view].widgets[widgetId].groupid = viewDiv;
+            if (viewDiv !== view) {
+                this.views[view].widgets[widgetId].groupid = viewDiv;
+            }
         }
         // if group edit
         if (viewDiv !== view) {

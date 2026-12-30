@@ -17,6 +17,9 @@
 function replaceGroupAttr(inputStr, groupAttrList) {
     var newString = inputStr;
     var match = false;
+    if (!inputStr || !groupAttrList) {
+        return {doesMatch: match, newString: newString};
+    }
     var ms = inputStr.match(/(groupAttr\d+)+?/g);
     if (ms) {
         match = true;
@@ -29,14 +32,17 @@ function replaceGroupAttr(inputStr, groupAttrList) {
 }
 
 function getWidgetGroup(views, view, widget) {
-    var widgets = views[view].widgets;
+    var widgets = views && views[view] && views[view].widgets;
+    if (!widgets || !widgets[widget]) {
+        return null;
+    }
     var groupID = widgets[widget].groupid;
-    if (groupID) {
+    if (groupID && widgets[groupID]) {
         return groupID;
     }
 
     for (var w in widgets) {
-        if (!widgets.hasOwnProperty(w) || !widgets[w].data) {
+        if (!widgets.hasOwnProperty(w) || !widgets[w] || !widgets[w].data) {
             continue;
         }
         var members = widgets[w].data.members;
@@ -479,7 +485,7 @@ function getUsedObjectIDs(views, isByViews) {
                         if (attr === 'visibility-oid' && data['visibility-oid']) {
                             var vid = data['visibility-oid'];
                             var vgroup = getWidgetGroup(views, view, id);
-                            if (vgroup) {
+                            if (vgroup && views[view].widgets[vgroup] && views[view].widgets[vgroup].data) {
                                 var result1 = replaceGroupAttr(vid, views[view].widgets[vgroup].data);
                                 if (result1.doesMatch) {
                                     vid = result1.newString;
@@ -494,7 +500,7 @@ function getUsedObjectIDs(views, isByViews) {
                         if (attr.match(/^signals-oid-/) && data[attr]) {
                             var sid = data[attr];
                             var group = getWidgetGroup(views, view, id);
-                            if (group) {
+                            if (group && views[view].widgets[group] && views[view].widgets[group].data) {
                                 var result2 = replaceGroupAttr(sid, views[view].widgets[group].data);
                                 if (result2.doesMatch) {
                                     sid = result2.newString;
@@ -513,7 +519,7 @@ function getUsedObjectIDs(views, isByViews) {
                         if (attr === 'lc-oid') {
                             var lcsid = data[attr];
                             var ggroup = getWidgetGroup(views, view, id);
-                            if (ggroup) {
+                            if (ggroup && views[view].widgets[ggroup] && views[view].widgets[ggroup].data) {
                                 var result3 = replaceGroupAttr(lcsid, views[view].widgets[ggroup].data);
                                 if (result3.doesMatch) {
                                     lcsid = result3.newString;
@@ -620,4 +626,6 @@ function getUsedObjectIDs(views, isByViews) {
 
 if (typeof module !== 'undefined' && module.parent) {
     module.exports.getUsedObjectIDs = getUsedObjectIDs;
+    module.exports.getWidgetGroup = getWidgetGroup;
+    module.exports.replaceGroupAttr = replaceGroupAttr;
 }
