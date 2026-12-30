@@ -216,6 +216,9 @@ Notice that these settings are valid only for reconnection and not for the first
     ### **WORK IN PROGRESS**
 -->
 ## Changelog
+### **WORK IN PROGRESS**
+* (@Voodoo2man) Fixed the missing channel above datapoint counts.
+
 ### 1.6.2 (2026-12-21)
 * (bluefox) Corrected `io-package.json`: license information and format of the welcome screen links
 * (bluefox) The installation directly from GitHub is blocked, because the built files are only in the npm package
