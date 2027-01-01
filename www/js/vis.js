@@ -1177,9 +1177,10 @@ var vis = {
         viewDiv = viewDiv || this.activeViewDiv;
 
         this.destroyWidget(viewDiv, view, widget);
+        var widgetGroupId = vis.views[view].widgets[widget] && vis.views[view].widgets[widget].groupid;
         this.renderWidget(viewDiv, view, widget, !this.views[viewDiv] && viewDiv !== widget ?
             viewDiv :
-            (vis.views[view].widgets[widget].groupid ? vis.views[view].widgets[widget].groupid : null));
+            (widgetGroupId && vis.views[view].widgets[widgetGroupId] ? widgetGroupId : null));
 
         updateContainers && this.updateContainers(viewDiv, view);
     },
@@ -1671,7 +1672,7 @@ var vis = {
 
         var widget = this.views[view].widgets[id];
 
-        if (groupId && widget) {
+        if (groupId && widget && this.views[view].widgets[groupId] && this.views[view].widgets[groupId].data) {
             widget = JSON.parse(JSON.stringify(widget));
             var aCount = parseInt(this.views[view].widgets[groupId].data.attrCount, 10);
             if (aCount) {
